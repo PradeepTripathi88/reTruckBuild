@@ -1,0 +1,9 @@
+requests
+fastapi
+uvicorn
+pandas
+numpy
+datetime
+flask
+pyxlsb
+xlwings
